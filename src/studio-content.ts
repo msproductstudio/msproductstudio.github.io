@@ -6,19 +6,24 @@ export const studioCnpj = "68.901.515/0001-04";
 export const career = [
   ["NationGG", "nation-mark.svg", "01.2026", null,
    ["Liderança técnica · Desenvolvedor independente", "Technical lead · Independent contractor"],
-   ["Lidero a arquitetura e o desenvolvimento da rede social, do frontend em React e Next.js aos serviços em Go. Coordeno entregas de feed, comunidades, chat, mídia, moderação e recompensas. Também acompanho métricas de produto e opero a plataforma na AWS com Kubernetes e GitOps.", "I lead development of the social network, from the React and Next.js frontend to Go services. I coordinate releases across feeds, communities, chat, media, moderation and rewards. I also track product metrics and run the platform on AWS with Kubernetes and GitOps."]],
+   ["Lidero a arquitetura e o desenvolvimento da rede social, do frontend em React e Next.js aos serviços em Go.", "I lead development of the social network, from the React and Next.js frontend to Go services."],
+   ["Coordeno entregas de feed, comunidades, chat, mídia, moderação e recompensas. Também acompanho métricas de produto e opero a plataforma na AWS com Kubernetes e GitOps.", "I coordinate releases across feeds, communities, chat, media, moderation and rewards. I also track product metrics and run the platform on AWS with Kubernetes and GitOps."]],
   ["Afterverse", "afterverse.png", "09.2024", "12.2025",
    ["Engenheiro de software", "Software engineer"],
-   ["Desenvolvi em Kotlin o backend dos servidores de jogos. Trabalhei com persistência em DynamoDB e serviços na AWS, do build no Jenkins à implantação com Rancher e Argo.", "I wrote game server software in Kotlin, working with DynamoDB and AWS services. I followed releases from Jenkins builds through deployment with Rancher and Argo."]],
+   ["Desenvolvi em Kotlin o backend dos servidores de jogos.", "I wrote game server software in Kotlin, working with DynamoDB and AWS services."],
+   ["Trabalhei com persistência em DynamoDB e serviços na AWS, do build no Jenkins à implantação com Rancher e Argo.", "I followed releases from Jenkins builds through deployment with Rancher and Argo."]],
   ["XP Inc.", "xp.png", "08.2023", "09.2024",
    ["Estágio em engenharia de software", "Software engineering intern"],
-   ["Trabalhei no backend de cadastro de clientes em C++ e PostgreSQL. Os sistemas mantidos pela equipe atendiam mais de 3 milhões de clientes.", "I worked on the client onboarding backend using C++ and PostgreSQL. Our team maintained systems serving over three million clients."]],
+   ["Trabalhei no backend de cadastro de clientes em C++ e PostgreSQL.", "I worked on the client onboarding backend using C++ and PostgreSQL."],
+   ["Os sistemas mantidos pela equipe atendiam mais de 3 milhões de clientes.", "Our team maintained systems serving over three million clients."]],
   ["AnimallTAG", "animalltag.png", "05.2023", "08.2023",
    ["Estágio em engenharia de software", "Software engineering intern"],
-   ["Modelei o banco MySQL do SisGado, sistema de gestão pecuária. Desenvolvi a interface e o backend em PHP com Laravel e liderei a criação da infraestrutura na AWS.", "I designed the MySQL database for SisGado, a livestock management system, built its frontend and Laravel/PHP backend, and led the design and implementation of its AWS infrastructure."]],
+   ["Modelei o banco MySQL do SisGado, sistema de gestão pecuária.", "I designed the MySQL database for SisGado, a livestock management system."],
+   ["Desenvolvi a interface e o backend em PHP com Laravel e liderei a criação da infraestrutura na AWS.", "I built its frontend and Laravel/PHP backend, and led the design and implementation of its AWS infrastructure."]],
   ["Opus Software", "opus.svg", "09.2022", "04.2023",
    ["Estágio em computação em nuvem", "Cloud computing intern"],
-   ["No programa de formação em nuvem, produzi material técnico e desenvolvi uma aplicação com Docker, Kubernetes e AWS. Apresentei o progresso do projeto a cada dois meses.", "As part of a cloud engineering program, I wrote technical training material, built an application using Docker, Kubernetes and AWS, and presented the project every two months."]]
+   ["Desenvolvi uma aplicação com Docker, Kubernetes e AWS no programa de formação em nuvem.", "I built an application with Docker, Kubernetes and AWS as part of a cloud engineering program."],
+   ["Produzi material técnico e apresentei o progresso do projeto a cada dois meses.", "I wrote training material and presented my progress every two months."]]
 ] as const;
 
 export const studioCopy = {

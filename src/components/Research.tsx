@@ -54,37 +54,45 @@ export default function Research({lang}:{lang:StudioLocale}) {
     [en?"Languages":"Idiomas",en?"Brazilian Portuguese (native) and English (fluent)":"Português brasileiro (nativo) e inglês (fluente)"]
   ];
   return <>
-    <section id="pesquisa" className="academic">
-      <h2 className="title">{en?"Education and research":"Formação e pesquisa"}</h2>
-      <div className="degree">
-        <div><span className="period">2020 – 2025 · São Carlos</span>
+    <section id="formacao" className="academic chapter">
+      <h2 className="title">{en?"Education":"Formação"}</h2>
+      <div className="degrees">
+        <article>
+          <div className="degree-head"><strong>USP</strong><span>2020 – 2025</span></div>
           <h3>{en?"University of São Paulo":"Universidade de São Paulo"}</h3>
-          <p>{en?"BSc in Computer Science, Institute of Mathematics and Computer Sciences (ICMC).":"Bacharelado em Ciência da Computação no Instituto de Ciências Matemáticas e de Computação (ICMC)."} </p>
-        </div>
-        <div className="grade"><strong>{en?"8.7":"8,7"}<small> / 10</small></strong>{en?"Academic average":"Média na graduação"}</div>
+          <p className="campus">ICMC · São Carlos</p>
+          <p>{en?"BSc in Computer Science at the Institute of Mathematics and Computer Sciences. My research focused on swarm intelligence and GPU computing.":"Bacharelado em Ciência da Computação no Instituto de Ciências Matemáticas e de Computação. Pesquisei inteligência de enxames e computação em GPU."}</p>
+          <div className="highlight">{en?"Academic average of 8.7 out of 10":"Média de 8,7 em 10 na graduação"}</div>
+        </article>
+        <article>
+          <div className="degree-head"><strong>IFSP</strong><span>2016 – 2019</span></div>
+          <h3>{en?"Federal Institute of São Paulo":"Instituto Federal de São Paulo"}</h3>
+          <p className="campus">Campus Piracicaba</p>
+          <p>{en?"Information Technology. I built a simulation for the robotics team, led a software project for a local nonprofit and co-founded the campus theater group.":"Formação em Tecnologia da Informação. Criei uma simulação para a equipe de robótica, liderei um projeto de software para uma entidade local e cofundei o grupo de teatro do campus."}</p>
+          <div className="highlight">{en?"Research presented at the 10th CONICT":"Pesquisa apresentada no 10º CONICT"}</div>
+        </article>
       </div>
-      <div className="school"><span className="period">2016 – 2019 · Piracicaba</span>
-        <h3>{en?"Federal Institute of São Paulo":"Instituto Federal de São Paulo"}</h3>
-        <p>{en?"Information Technology. I co-founded the campus theater group and developed my first robotics research project.":"Formação em Tecnologia da Informação. Fui cofundador do grupo de teatro do campus e desenvolvi minha primeira pesquisa em robótica."}</p>
-      </div>
+    </section>
+    <section id="pesquisa" className="academic chapter">
+      <h2 className="title">{en?"Research projects":"Projetos de pesquisa"}</h2>
       <div className="studies">
         {studies.map((item,i)=><article key={item.href}>
           <div className="experiment">{i
             ? <video controls playsInline preload="none" poster="/media/robots.png" aria-label={item.media[ix]} src="/media/robots.mp4"/>
             : <img loading="lazy" src="/media/ants-report.png" alt={item.media[ix]}/>}</div>
-          <span className="period">{item.date}</span><h3>{item.name[ix]}</h3>
-          <p>{item.text[ix]}</p><p>{item.detail[ix]}</p>
-          <a href={item.href} aria-label={item.name[ix]+" · GitHub"}>{en?"View on GitHub":"Ver no GitHub"} <span aria-hidden="true">↗</span></a>
+          <div className="study-body"><span className="period">{item.date}</span><h3>{item.name[ix]}</h3>
+          <p>{item.text[ix]}</p><details><summary>{en?"About the research":"Sobre a pesquisa"}<span className="sr"> · {item.name[ix]}</span></summary><p>{item.detail[ix]}</p></details>
+          <a href={item.href} aria-label={item.name[ix]+" · GitHub"}>{en?"View on GitHub":"Ver no GitHub"} <span aria-hidden="true">↗</span></a></div>
         </article>)}
       </div>
     </section>
-    <section className="academic">
+    <section id="conquistas" className="academic chapter">
       <h2 className="title">{en?"Teaching, outreach and awards":"Ensino, extensão e prêmios"}</h2>
-      {experience.map(([period,name,body])=><article key={name} className="award">
-        <span className="period">{period}</span><h3>{name}</h3><p>{body}</p>
-      </article>)}
+      <div className="awards">{experience.map(([period,name,body])=><article key={name} className="award">
+        <div><span className="period">{period}</span><h3>{name}</h3></div><p>{body}</p>
+      </article>)}</div>
     </section>
-    <section className="academic">
+    <section id="competencias" className="academic chapter">
       <h2 className="title">{en?"Skills":"Competências"}</h2>
       <dl className="skill-list">{skills.map(([name,items])=><div key={name}><dt>{name}</dt><dd>{items}</dd></div>)}</dl>
     </section>

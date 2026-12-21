@@ -1,4 +1,5 @@
 import { career, studioCopy, studioCnpj, studioLegalName, type StudioLocale } from "@/studio-content";
+import ProfileNav from "./ProfileNav";
 import Research from "./Research";
 import Contact from "./Contact";
 
@@ -22,7 +23,7 @@ export default function Studio({lang}:{lang:StudioLocale}) {
       </a>
       <a className="contact-link" href="#contato">{t.nav[3]} <Arrow/></a>
     </div></header>
-    <main id="main" className="shell">
+    <main id="main"><div className="shell">
       <div className="hero">
         <div className="intro">
           <h1 translate="no">MS Product<br/>Studio<span>.</span></h1>
@@ -54,10 +55,10 @@ export default function Studio({lang}:{lang:StudioLocale}) {
           </a>
         </div>
       </section>
+      </div>
+    <div className="profile"><div className="shell">
       <section id="fundador" className="founder">
-        <div className="identity">
-
-          <div><span className="kicker">{t.founder}</span><h2>{t.name}</h2></div>
+        <div className="identity"><div><span className="kicker">{t.founder}</span><h2>{t.name}</h2><p>{idx?"Software engineer":"Engenheiro de software"}</p></div>
         </div>
         <div className="story"><p>{t.bio}</p><p>{t.bio2}</p>
           <div className="profiles"><a href="https://www.linkedin.com/in/matheuslosilva/">LinkedIn <Arrow/></a>
@@ -65,19 +66,24 @@ export default function Studio({lang}:{lang:StudioLocale}) {
             <a href="https://lattes.cnpq.br/1199400949344072">{t.profile} <Arrow/></a></div>
         </div>
       </section>
-      <section id="trajetoria" className="work">
+      <ProfileNav english={idx===1}/>
+      <section id="trajetoria" className="work chapter">
         <h2 className="title">{t.career}</h2>
         <ol className="timeline">
-          {career.map(([name,logo,from,to,role,work])=><li key={name}>
+          {career.map(([name,logo,from,to,role,work,more])=><li key={name}>
             <span className="dates">{from} – {to??t.now}</span>
             <div className="company"><img loading="lazy" width="78" height="46" className={"employer "+logo.split('.')[0]} src={"/studio/"+logo} alt=""/></div>
             <div className="job"><h3 translate="no">{name}</h3><span>{role[idx]}</span></div>
-            <p>{work[idx]}</p>
+            <div className="job-description">
+              <p>{work[idx]}</p>
+              <details><summary>{idx?"Responsibilities":"Atuação"}<span className="sr"> · {name}</span></summary>
+              <p>{more[idx]}</p></details>
+            </div>
           </li>)}
         </ol>
       </section>
       <Research lang={lang}/>
-    </main>
+    </div></div></main>
     <footer id="contato"><div className="shell">
       <div className="footer-contact"><div><h2>{t.contact}</h2><Contact labels={[t.copy,t.copied,t.error]}/></div>
       <a href="#inicio" aria-label={t.top} title={t.top} className="top"><Arrow dir="up"/></a></div>
