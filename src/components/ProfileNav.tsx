@@ -5,7 +5,7 @@ const sections = [
   ["trajetoria", "Experiência", "Experience"],
   ["formacao", "Formação", "Education"],
   ["pesquisa", "Pesquisa", "Research"],
-  ["conquistas", "Conquistas", "Achievements"],
+  ["conquistas", "Ensino e prêmios", "Teaching and awards"],
   ["competencias", "Competências", "Skills"],
 ];
 

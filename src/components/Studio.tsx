@@ -21,7 +21,7 @@ export default function Studio({lang}:{lang:StudioLocale}) {
       <a className="language" title={t.language} aria-label={t.language} href={idx?"/":"/en/"} hrefLang={idx?"pt-BR":"en"}>
         <svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" strokeWidth="1.65" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12H21"/></svg>{idx?"PT":"EN"}
       </a>
-      <a className="contact-link" href="#contato">{t.nav[3]} <Arrow/></a>
+      <a className="contact-link" href="#contato">{t.nav[3]} <Arrow dir="down"/></a>
     </div></header>
     <main id="main"><div className="shell">
       <div className="hero">
@@ -70,14 +70,16 @@ export default function Studio({lang}:{lang:StudioLocale}) {
       <section id="trajetoria" className="work chapter">
         <h2 className="title">{t.career}</h2>
         <ol className="timeline">
-          {career.map(([name,logo,from,to,role,work,more])=><li key={name}>
+          {career.map(({name,logo,from,to,role,work,detail})=><li key={name}>
             <span className="dates">{from} – {to??t.now}</span>
             <div className="company"><img loading="lazy" width="78" height="46" className={"employer "+logo.split('.')[0]} src={"/studio/"+logo} alt=""/></div>
             <div className="job"><h3 translate="no">{name}</h3><span>{role[idx]}</span></div>
             <div className="job-description">
-              <p>{work[idx]}</p>
-              <details><summary>{idx?"Responsibilities":"Atuação"}<span className="sr"> · {name}</span></summary>
-              <p>{more[idx]}</p></details>
+              <p>{work[idx]}{detail.kind==="inline" && " "+detail.text[idx]}</p>
+              {detail.kind!=="inline" && <details>
+                <summary>{detail.label[idx]}{detail.kind==="role" && <span className="sr"> · {name}</span>}</summary>
+                <p>{detail.text[idx]}</p>
+              </details>}
             </div>
           </li>)}
         </ol>
