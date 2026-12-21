@@ -7,7 +7,7 @@ Institutional site built with Next.js and exported as static files. Production r
 ## Content
 
 - Edit projects, founder, professional timeline and contact in `src/studio-content.ts`. NationGG is featured as engineering work. Argos is a Studio product.
-- The layout, illustration and copy-email control live in `src/components/{Studio,Blueprint,Contact}.tsx`.
+- The layout, academic work and email action live in `src/components/{Studio,Research,Contact}.tsx`. Research media are under `public/media`.
 - Keep the operator's legal name, CNPJ and public contact in sync across both languages and the privacy pages. Keep personal contact details and the original résumé out of the export.
 - Public routes are `/`, `/pt/`, `/en/`, `/privacidade/` and `/privacy/`. Fonts and brand artwork are served locally.
 

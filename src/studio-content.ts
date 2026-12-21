@@ -6,19 +6,19 @@ export const studioCnpj = "68.901.515/0001-04";
 export const career = [
   ["NationGG", "nation-mark.svg", "01.2026", null,
    ["Liderança técnica · Desenvolvedor independente", "Technical lead · Independent contractor"],
-   ["Arquitetura e desenvolvimento da plataforma social para jogadores. Do feed e das comunidades aos serviços de mensagens e à operação em produção.", "Architecture and development of a social platform for gamers, from feeds and communities to messaging services and production operations."]],
+   ["Lidero a arquitetura e o desenvolvimento da rede social, do frontend em React e Next.js aos serviços em Go. Coordeno entregas de feed, comunidades, chat, mídia, moderação e recompensas. Também acompanho métricas de produto e opero a plataforma na AWS com Kubernetes e GitOps.", "I lead development of the social network, from the React and Next.js frontend to Go services. I coordinate releases across feeds, communities, chat, media, moderation and rewards. I also track product metrics and run the platform on AWS with Kubernetes and GitOps."]],
   ["Afterverse", "afterverse.png", "09.2024", "12.2025",
    ["Engenheiro de software", "Software engineer"],
-   ["Servidores de jogos em Kotlin, com DynamoDB e AWS. Entregas e operação dos serviços com Jenkins, Rancher e Argo.", "Game servers in Kotlin with DynamoDB and AWS. Service delivery and operations using Jenkins, Rancher and Argo."]],
+   ["Desenvolvi em Kotlin o backend dos servidores de jogos. Trabalhei com persistência em DynamoDB e serviços na AWS, do build no Jenkins à implantação com Rancher e Argo.", "I wrote game server software in Kotlin, working with DynamoDB and AWS services. I followed releases from Jenkins builds through deployment with Rancher and Argo."]],
   ["XP Inc.", "xp.png", "08.2023", "09.2024",
    ["Estágio em engenharia de software", "Software engineering intern"],
-   ["Desenvolvimento dos sistemas de cadastro de clientes em C++ e PostgreSQL.", "Development of client onboarding systems in C++ and PostgreSQL."]],
+   ["Trabalhei no backend de cadastro de clientes em C++ e PostgreSQL. Os sistemas mantidos pela equipe atendiam mais de 3 milhões de clientes.", "I worked on the client onboarding backend using C++ and PostgreSQL. Our team maintained systems serving over three million clients."]],
   ["AnimallTAG", "animalltag.png", "05.2023", "08.2023",
    ["Estágio em engenharia de software", "Software engineering intern"],
-   ["Banco de dados, interface e infraestrutura na AWS para o SisGado, sistema de gestão pecuária desenvolvido com MySQL e Laravel.", "Database, interface and AWS infrastructure for SisGado, a livestock management system built with MySQL and Laravel."]],
+   ["Modelei o banco MySQL do SisGado, sistema de gestão pecuária. Desenvolvi a interface e o backend em PHP com Laravel e liderei a criação da infraestrutura na AWS.", "I designed the MySQL database for SisGado, a livestock management system, built its frontend and Laravel/PHP backend, and led the design and implementation of its AWS infrastructure."]],
   ["Opus Software", "opus.svg", "09.2022", "04.2023",
    ["Estágio em computação em nuvem", "Cloud computing intern"],
-   ["Desenvolvimento de uma aplicação com Docker, Kubernetes e AWS no programa de formação em nuvem da Opus.", "Built an application with Docker, Kubernetes and AWS in the Opus cloud training program."]]
+   ["No programa de formação em nuvem, produzi material técnico e desenvolvi uma aplicação com Docker, Kubernetes e AWS. Apresentei o progresso do projeto a cada dois meses.", "As part of a cloud engineering program, I wrote technical training material, built an application using Docker, Kubernetes and AWS, and presented the project every two months."]]
 ] as const;
 
 export const studioCopy = {
@@ -32,10 +32,7 @@ export const studioCopy = {
   action: "Ver no WhatsApp", founder: "Fundador e proprietário", name:"Matheus Silva",
   bio:"Sou cientista da computação formado pelo ICMC da USP, em São Carlos. Minha experiência passa por serviços financeiros, servidores de jogos e plataformas sociais.",
   bio2:"Fundei o MS Product Studio para desenvolver produtos próprios e trabalhar com outras equipes de tecnologia. Hoje lidero o desenvolvimento da NationGG e crio o Argos.",
-  career:"Trajetória profissional", now:"atual", learn:"Formação e pesquisa",
-  college:"Bacharelado em Ciência da Computação · ICMC, USP", school:"Formação em Tecnologia da Informação · IFSP, Piracicaba",
-  research:"Na iniciação científica, desenvolvi um simulador de busca e resgate inspirado em colônias de formigas. Investiguei como otimizar o comportamento coletivo com algoritmos evolutivos e aceleração por hardware.",
-  olympiad:"OBMEP · Ouro em 2015, prata em 2013 e bronze em 2012.",
+  career:"Trajetória profissional", now:"atual",
   privacy:"Privacidade", contact:"Contato do Studio", top:"Voltar ao início", profile:"Currículo Lattes", copy:"Copiar email", copied:"Email copiado", error:"Selecione o endereço para copiar.", menu:"Menu",
  },
  en: {
@@ -48,10 +45,7 @@ export const studioCopy = {
   action:"Open WhatsApp", founder:"Founder and owner", name:"Matheus Silva",
   bio:"I studied computer science at ICMC, University of São Paulo, in São Carlos. My work spans financial services, game servers and social platforms.",
   bio2:"I founded MS Product Studio to build my own products and work with other engineering teams. Today I lead development at NationGG and build Argos.",
-  career:"Work experience", now:"present", learn:"Education and research",
-  college:"BSc in Computer Science · ICMC, University of São Paulo", school:"Information Technology · IFSP, Piracicaba",
-  research:"As an undergraduate researcher I built a search and rescue simulator inspired by ant colonies. I studied how evolutionary algorithms and hardware acceleration can improve collective behavior.",
-  olympiad:"Brazilian Mathematics Olympiad for Public Schools · Gold in 2015, silver in 2013 and bronze in 2012.",
+  career:"Work experience", now:"present",
   privacy:"Privacy", contact:"Contact the studio", top:"Back to top", profile:"Lattes CV", copy:"Copy email", copied:"Email copied", error:"Select the address to copy it.", menu:"Menu",
  }
 };

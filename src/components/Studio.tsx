@@ -1,12 +1,12 @@
 import { career, studioCopy, studioCnpj, studioLegalName, type StudioLocale } from "@/studio-content";
-import Blueprint, { Monogram } from "./Blueprint";
+import Research from "./Research";
 import Contact from "./Contact";
 
 function Arrow({dir = "out"}: {dir?: "out"|"down"|"up"}){
   return <svg width="20" height="20" viewBox="0 0 24 24" className={dir} aria-hidden="true" stroke="currentColor" fill="none" strokeWidth="1.85"><path d="M5 19 19 5M5 5H19V19"/></svg>
 }
 function Signature(){
-  return <a className="signature" href="#inicio" translate="no"><Monogram/>MS Product Studio</a>
+  return <a className="signature" href="#inicio" translate="no">MS Product Studio</a>
 }
 
 export default function Studio({lang}:{lang:StudioLocale}) {
@@ -16,7 +16,7 @@ export default function Studio({lang}:{lang:StudioLocale}) {
     <a className="skip" href="#main">{t.skip}</a>
     <header id="inicio"><div className="shell bar">
       <Signature/>
-      <nav aria-label={t.menu}>{t.nav.slice(0,3).map((item,i)=><a key={item} href={"#"+ids[i]}>{item}</a>)}</nav>
+      <nav aria-label={t.menu}>{t.nav.slice(0,3).map((item,i)=><a key={item} href={"#"+ids[i]}>{item}</a>)}<a href="#pesquisa">{idx?"Research":"Pesquisa"}</a></nav>
       <a className="language" title={t.language} aria-label={t.language} href={idx?"/":"/en/"} hrefLang={idx?"pt-BR":"en"}>
         <svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" strokeWidth="1.65" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12H21"/></svg>{idx?"PT":"EN"}
       </a>
@@ -26,10 +26,12 @@ export default function Studio({lang}:{lang:StudioLocale}) {
       <div className="hero">
         <div className="intro">
           <h1 translate="no">MS Product<br/>Studio<span>.</span></h1>
+        </div>
+        <div className="studio-summary">
           <p>{t.intro}</p>
           <a className="primary" href="#projetos">{t.cta}<Arrow dir="down"/></a>
         </div>
-        <Blueprint/>
+
       </div>
       <section id="projetos">
         <h2 className="title">{t.projects}</h2>
@@ -54,7 +56,7 @@ export default function Studio({lang}:{lang:StudioLocale}) {
       </section>
       <section id="fundador" className="founder">
         <div className="identity">
-          <div className="portrait" aria-hidden="true"><Monogram/></div>
+
           <div><span className="kicker">{t.founder}</span><h2>{t.name}</h2></div>
         </div>
         <div className="story"><p>{t.bio}</p><p>{t.bio2}</p>
@@ -73,10 +75,8 @@ export default function Studio({lang}:{lang:StudioLocale}) {
             <p>{work[idx]}</p>
           </li>)}
         </ol>
-        <details><summary>{t.learn}</summary>
-          <div><p><strong>2020 – 2025</strong>{t.college}</p><p><strong>2016 – 2019</strong>{t.school}</p><p>{t.research}</p><p>{t.olympiad}</p></div>
-        </details>
       </section>
+      <Research lang={lang}/>
     </main>
     <footer id="contato"><div className="shell">
       <div className="footer-contact"><div><h2>{t.contact}</h2><Contact labels={[t.copy,t.copied,t.error]}/></div>
