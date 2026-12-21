@@ -5,25 +5,25 @@ export const studioCnpj = "68.901.515/0001-04";
 
 export const career = [
   ["NationGG", "nation-mark.svg", "01.2026", null,
-   ["Liderança técnica · Desenvolvedor independente", "Technical lead · Independent contractor"],
-   ["Lidero a arquitetura e o desenvolvimento da rede social, do frontend em React e Next.js aos serviços em Go.", "I lead development of the social network, from the React and Next.js frontend to Go services."],
-   ["Coordeno entregas de feed, comunidades, chat, mídia, moderação e recompensas. Também acompanho métricas de produto e opero a plataforma na AWS com Kubernetes e GitOps.", "I coordinate releases across feeds, communities, chat, media, moderation and rewards. I also track product metrics and run the platform on AWS with Kubernetes and GitOps."]],
+   ["Independent contractor (stealth mode)", "Independent contractor (stealth mode)"],
+   ["Liderança do desenvolvimento de uma plataforma social para jogos, com responsabilidade pela arquitetura técnica, entregas full stack e operação em produção.", "Leading the development of a social gaming platform, with responsibility for technical architecture, full-stack delivery and production operations."],
+   ["Desenvolvimento de microsserviços em Go e aplicações React/Next.js com TypeScript, PostgreSQL, Redis, Kafka e gRPC. Liderança das entregas de feeds sociais, comunidades, mensagens, processamento de mídia, moderação, recompensas, publicidade e análise de produto. Gestão de AWS/Kubernetes, CI/CD e GitOps, com testes automatizados, observabilidade e implantações controladas.", "Developing Go microservices and React/Next.js applications with TypeScript, PostgreSQL, Redis, Kafka and gRPC. Leading delivery of social feeds, communities, messaging, media processing, moderation, rewards, advertising and product analytics. Managing AWS/Kubernetes, CI/CD and GitOps, including automated testing, observability and controlled deployments."]],
   ["Afterverse", "afterverse.png", "09.2024", "12.2025",
    ["Engenheiro de software", "Software engineer"],
-   ["Desenvolvi em Kotlin o backend dos servidores de jogos.", "I wrote game server software in Kotlin, working with DynamoDB and AWS services."],
-   ["Trabalhei com persistência em DynamoDB e serviços na AWS, do build no Jenkins à implantação com Rancher e Argo.", "I followed releases from Jenkins builds through deployment with Rancher and Argo."]],
+   ["Desenvolvimento backend em Kotlin para servidores de jogos de alto desempenho, com DynamoDB, AWS, Jenkins, Rancher e Argo.", "Backend development in Kotlin for high-performance game servers using DynamoDB, AWS, Jenkins, Rancher and Argo."],
+   ["Empresa fundada em 2019, com mais de 50 milhões de usuários em mais de 14 países e mais de 300 criadores de conteúdo parceiros.", "Founded in 2019, the company had over 50 million users in more than 14 countries and partnered with over 300 content creators."]],
   ["XP Inc.", "xp.png", "08.2023", "09.2024",
    ["Estágio em engenharia de software", "Software engineering intern"],
-   ["Trabalhei no backend de cadastro de clientes em C++ e PostgreSQL.", "I worked on the client onboarding backend using C++ and PostgreSQL."],
-   ["Os sistemas mantidos pela equipe atendiam mais de 3 milhões de clientes.", "Our team maintained systems serving over three million clients."]],
+   ["Atuação no backend dos sistemas de cadastro de clientes, em C++ e PostgreSQL, em equipe com 10 colegas, atendendo a mais de 3 milhões de clientes.", "Worked on the backend of client onboarding systems in C++ and PostgreSQL alongside 10 colleagues, serving more than 3 million clients."],
+   ["Instituição fundada em 2001, com mais de 6 mil colaboradores.", "Founded in 2001, the institution had more than 6,000 employees."]],
   ["AnimallTAG", "animalltag.png", "05.2023", "08.2023",
    ["Estágio em engenharia de software", "Software engineering intern"],
-   ["Modelei o banco MySQL do SisGado, sistema de gestão pecuária.", "I designed the MySQL database for SisGado, a livestock management system."],
-   ["Desenvolvi a interface e o backend em PHP com Laravel e liderei a criação da infraestrutura na AWS.", "I built its frontend and Laravel/PHP backend, and led the design and implementation of its AWS infrastructure."]],
+   ["Planejamento e criação do banco MySQL do SisGado, sistema de gestão pecuária. Implementação do backend em PHP/Laravel e do frontend.", "Planned and built the MySQL database for SisGado, a livestock management system. Implemented the PHP/Laravel backend and the frontend."],
+   ["Liderança do desenvolvimento e da arquitetura da infraestrutura AWS do sistema.", "Led the development and architecture of the system’s AWS infrastructure."]],
   ["Opus Software", "opus.svg", "09.2022", "04.2023",
    ["Estágio em computação em nuvem", "Cloud computing intern"],
-   ["Desenvolvi uma aplicação com Docker, Kubernetes e AWS no programa de formação em nuvem.", "I built an application with Docker, Kubernetes and AWS as part of a cloud engineering program."],
-   ["Produzi material técnico e apresentei o progresso do projeto a cada dois meses.", "I wrote training material and presented my progress every two months."]]
+   ["Participação no programa de estágio em nuvem de empresa de São Paulo com mais de 30 anos de mercado.", "Participated in the cloud internship program at a São Paulo company with over 30 years in business."],
+   ["Produção de material teórico e desenvolvimento de sistema prático com Docker, Kubernetes e AWS. Reuniões semanais com equipe, mentor e gestor e apresentações bimestrais dos projetos.", "Produced theoretical material and developed a working system using Docker, Kubernetes and AWS. Met weekly with the team, mentor and manager, and presented projects every two months."]]
 ] as const;
 
 export const studioCopy = {
