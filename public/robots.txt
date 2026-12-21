@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://msproductstudio.github.io/sitemap.xml

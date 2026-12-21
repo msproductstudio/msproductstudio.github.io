@@ -1,13 +1,14 @@
-name: Deploy portfolio to GitHub Pages
+name: Validate Studio website
 on:
   push:
     branches: [main]
+  pull_request:
   workflow_dispatch:
 permissions:
   contents: read
 concurrency:
-  group: pages
-  cancel-in-progress: false
+  group: studio-check-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -20,19 +21,10 @@ jobs:
       - run: npm ci
       - run: npm run check
       - run: npm run build
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: out
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Deploy
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Verify exported site
+        run: |
+          for file in index.html pt/index.html en/index.html privacidade/index.html privacy/index.html robots.txt sitemap.xml _headers; do
+            test -s "out/$file" || exit 1
+          done
+          grep -q 'contato@msproductstudio.com' out/index.html
+          grep -q 'https://msproductstudio.com' out/sitemap.xml
