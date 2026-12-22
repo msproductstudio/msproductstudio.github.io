@@ -48,7 +48,7 @@ export default function Studio({lang}:{lang:StudioLocale}) {
           <a className="project argos" href="https://oiargos.com/" aria-label={t.projectLink+" Argos"}>
             <div className="art">
               <span className="ring one"/><span className="ring two"/><span className="ring three"/>
-              <img className="alogo" src="/studio/argos.svg" width="339" height="124" alt="Argos"/>
+              <img className="alogo" src="/studio/argos.svg?v=7f2aef4d47f4" width="352" height="128" alt="Argos"/>
               <span className="open"><Arrow/></span>
             </div>
             <h3>{t.argosTitle}</h3><p>{t.argosText}</p>
